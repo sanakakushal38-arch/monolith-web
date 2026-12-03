@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090b10">
+<meta name="description" content="Monolith Web creates thoughtful, modern websites for ambitious local businesses and growing brands.">
+<title>MONOLITH WEB — Digital presence, built with purpose</title>
+<style>
+:root{--bg:#090b10;--surface:#11151d;--surface2:#171d27;--text:#f4f5f2;--muted:#a7afba;--line:#29313d;--lime:#c4f36b;--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(9,11,16,.88);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.12em;font-size:15px}.mark{width:36px;height:36px;display:grid;place-items:center;background:var(--lime);color:#10150a;border-radius:9px;font-size:20px;font-weight:950;letter-spacing:-.08em}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:.27em;margin-top:-3px}.links{display:flex;align-items:center;gap:30px;color:#c2c8d0;font-size:13px}.links a:hover{color:var(--lime)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 18px;border-radius:7px;font-weight:750;font-size:13px;transition:.2s}.nav-cta,.btn.primary{background:var(--lime);color:#11160b}.nav-cta:hover,.btn.primary:hover{transform:translateY(-2px);filter:brightness(1.06)}.menu{display:none;background:none;border:0;color:white;font-size:25px}
+.hero{position:relative;overflow:hidden;padding:118px 0 105px;background:radial-gradient(ellipse at 83% 30%,rgba(150,195,78,.17),transparent 34%),radial-gradient(ellipse at 5% 90%,rgba(65,92,145,.13),transparent 36%),var(--bg)}
+.hero:after{content:"";position:absolute;right:-90px;top:80px;width:440px;height:440px;border:1px solid rgba(196,243,107,.12);border-radius:50%;box-shadow:0 0 0 55px rgba(196,243,107,.025),0 0 0 110px rgba(196,243,107,.018);pointer-events:none}
+.eyebrow{display:flex;align-items:center;gap:10px;color:var(--lime);font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}.eyebrow:before{content:"";width:24px;height:1px;background:var(--lime)}
+h1{font-size:clamp(48px,8vw,94px);line-height:.99;letter-spacing:-.065em;max-width:850px;margin:26px 0 22px;font-weight:850}h1 span{color:var(--lime)}.lead{max-width:590px;color:var(--muted);font-size:18px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}.btn.secondary{border:1px solid var(--line);color:var(--text)}.btn.secondary:hover{border-color:var(--lime);color:var(--lime)}.hero-note{margin-top:60px;padding-top:20px;border-top:1px solid var(--line);display:flex;gap:34px;flex-wrap:wrap;color:var(--muted);font-size:12px}.hero-note b{color:var(--text);font-weight:650}
+section{padding:94px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:34px}.kicker{color:var(--lime);font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}.heading{font-size:clamp(34px,5vw,54px);letter-spacing:-.05em;line-height:1.05;margin:12px 0}.sub{color:var(--muted);max-width:550px;margin:0}.services{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.service{min-height:230px;padding:25px;background:linear-gradient(145deg,var(--surface2),var(--surface));border:1px solid var(--line);border-radius:12px;transition:.25s}.service:hover{transform:translateY(-5px);border-color:rgba(196,243,107,.65)}.service .num{color:var(--lime);font-size:11px;letter-spacing:.14em}.service h3{font-size:19px;margin:35px 0 8px}.service p{color:var(--muted);font-size:13px;margin:0}
+.band{background:#0e1219;border-block:1px solid rgba(255,255,255,.06)}.work-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.work-card{overflow:hidden;border:1px solid var(--line);border-radius:13px;background:var(--surface)}.mock{min-height:255px;display:flex;align-items:center;justify-content:center;padding:25px;position:relative;overflow:hidden}.mock.cafe{background:linear-gradient(135deg,#30281f,#121716)}.mock.store{background:linear-gradient(135deg,#20243b,#11151d)}.mock:before{content:"";position:absolute;width:250px;height:250px;border:1px solid rgba(255,255,255,.14);border-radius:50%;box-shadow:0 0 0 35px rgba(255,255,255,.025),0 0 0 70px rgba(255,255,255,.02)}.mock-label{position:relative;text-align:center;font-weight:900;font-size:clamp(27px,4vw,43px);letter-spacing:.12em}.mock-label small{display:block;font-size:9px;letter-spacing:.3em;color:#d2d2c6;margin-top:7px}.work-info{padding:21px 23px}.work-info h3{margin:0 0 5px;font-size:18px}.work-info p{margin:0;color:var(--muted);font-size:13px}.demo-label{display:inline-block;margin-top:12px;color:var(--lime);font-size:10px;letter-spacing:.13em;text-transform:uppercase}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.about-panel{border:1px solid var(--line);border-radius:14px;padding:32px;background:radial-gradient(circle at 90% 10%,rgba(196,243,107,.12),transparent 35%),var(--surface)}.about-panel .big{font-size:64px;line-height:1;color:var(--lime);font-weight:900;letter-spacing:-.08em}.about-panel h3{font-size:23px;margin:20px 0 8px}.about-panel p{color:var(--muted);font-size:14px}.principles{display:grid;gap:16px;margin-top:28px}.principle{display:flex;gap:13px;align-items:start}.check{width:23px;height:23px;flex:0 0 23px;border-radius:50%;display:grid;place-items:center;background:rgba(196,243,107,.13);color:var(--lime);font-size:12px}.principle b{display:block;font-size:14px}.principle span{display:block;color:var(--muted);font-size:12px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.step{padding:24px;border-top:1px solid var(--lime);background:var(--surface)}.step .num{color:var(--lime);font-size:11px;letter-spacing:.14em}.step h3{margin:13px 0 7px;font-size:18px}.step p{margin:0;color:var(--muted);font-size:13px}
+.contact{background:#0e1219;border-top:1px solid rgba(255,255,255,.06)}.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:55px}.contact-details{color:var(--muted);font-size:14px}.contact-details strong{color:var(--text)}.form{display:grid;grid-template-columns:1fr 1fr;gap:13px}.form .full{grid-column:1/-1}label{display:block;color:#d6dbe1;font-size:11px;font-weight:700;margin:0 0 6px}input,textarea,select{width:100%;background:#151b24;border:1px solid #303a48;color:var(--text);border-radius:7px;padding:13px 14px;outline:none}input:focus,textarea:focus,select:focus{border-color:var(--lime)}textarea{min-height:125px;resize:vertical}select option{background:#151b24}.form-status{grid-column:1/-1;color:var(--lime);font-size:12px;min-height:20px}.form button{border:0;cursor:pointer}
+footer{padding:27px 0;border-top:1px solid var(--line);color:var(--muted);font-size:11px}.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.foot b{color:var(--text);letter-spacing:.13em}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:900px){.services{grid-template-columns:repeat(2,1fr)}.split{gap:35px}}
+@media(max-width:650px){.wrap{width:min(var(--max),calc(100% - 32px))}.menu{display:block}.links{display:none;position:absolute;top:76px;left:0;right:0;padding:22px 25px;background:#10151d;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.links.open{display:flex}.nav-cta{display:none}.hero{padding:90px 0 70px}.hero:after{right:-250px}.lead{font-size:16px}.hero-note{gap:14px;flex-direction:column}.section-head{display:block}.services,.work-grid,.split,.steps,.contact-grid{grid-template-columns:1fr}section{padding:70px 0}.service{min-height:190px}.service h3{margin-top:25px}.mock{min-height:210px}.form{grid-template-columns:1fr}.form .full{grid-column:auto}.about-panel{padding:25px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home" aria-label="Monolith Web home"><span class="mark">M.</span><span>MONOLITH<small>WEB STUDIO</small></span></a>
+    <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="links" id="links" aria-label="Main navigation">
+      <a href="#services">Services</a><a href="#work">Concepts</a><a href="#about">About</a><a href="#process">Process</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="#contact">Start a project ↗</a>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div class="eyebrow">Independent digital studio</div>
+      <h1>Your business.<br><span>Beautifully online.</span></h1>
+      <p class="lead">We create clear, modern websites that help businesses make a strong first impression and give customers an easier way to connect.</p>
+      <div class="actions"><a class="btn primary" href="#contact">Discuss your website ↗</a><a class="btn secondary" href="#services">Explore what we do</a></div>
+      <div class="hero-note"><span><b>Thoughtful design</b> — made for real people</span><span><b>Mobile-first</b> — works across screens</span><span><b>Clear communication</b> — from idea to launch</span></div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head"><div><div class="kicker">What we can create</div><h2 class="heading">Digital tools for<br>growing businesses.</h2></div><p class="sub">From a first online presence to a polished storefront, we shape each project around what your business actually needs.</p></div>
+      <div class="services">
+        <article class="service reveal"><div class="num">01 / PRESENCE</div><h3>Business websites</h3><p>Introduce your business, explain your services and make it easy for customers to reach you.</p></article>
+        <article class="service reveal"><div class="num">02 / CATALOGUES</div><h3>Product showcases</h3><p>Present products, categories and useful details in a clean, easy-to-browse format.</p></article>
+        <article class="service reveal"><div class="num">03 / CAMPAIGNS</div><h3>Landing pages</h3><p>Focused pages for a promotion, service or launch, with one clear next step for visitors.</p></article>
+        <article class="service reveal"><div class="num">04 / REFRESH</div><h3>Website redesign</h3><p>Give an existing website a more consistent, accessible and mobile-friendly experience.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="work">
+    <div class="wrap">
+      <div class="kicker">A glimpse of the possibilities</div><h2 class="heading">Design directions.</h2>
+      <p class="sub">These are illustrative concept previews, not completed client projects. Your website will be tailored to your brand.</p>
+      <div class="work-grid">
+        <article class="work-card reveal"><div class="mock cafe"><div class="mock-label">NOIR CAFÉ<small>COFFEE · FOOD · COMMUNITY</small></div></div><div class="work-info"><h3>Hospitality concept</h3><p>A warm, editorial-style restaurant or café website.</p><span class="demo-label">Illustrative concept</span></div></article>
+        <article class="work-card reveal"><div class="mock store"><div class="mock-label">NORTH / FORM<small>EVERYDAY OBJECTS, REFINED</small></div></div><div class="work-info"><h3>Retail concept</h3><p>A product-led layout for a boutique or local shop.</p><span class="demo-label">Illustrative concept</span></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap split">
+      <div><div class="kicker">The studio</div><h2 class="heading">Built with purpose.<br>Made to move you forward.</h2><p class="sub">MONOLITH WEB is an emerging digital studio with a simple aim: make useful, well-designed websites more approachable for local businesses and ambitious brands.</p>
+        <div class="principles"><div class="principle"><span class="check">✓</span><div><b>Clarity over clutter</b><span>Every section should have a reason to be there.</span></div></div><div class="principle"><span class="check">✓</span><div><b>Designed for mobile</b><span>A polished experience on phones, tablets and desktops.</span></div></div><div class="principle"><span class="check">✓</span><div><b>Honest collaboration</b><span>Clear scope, realistic timelines and no made-up promises.</span></div></div></div>
+      </div>
+      <aside class="about-panel reveal"><div class="big">M.</div><h3>A strong first impression starts here.</h3><p>Tell us what you do, who you serve and what you want your website to achieve. We'll use that as the starting point for a considered design.</p></aside>
+    </div>
+  </section>
+
+  <section class="band" id="process">
+    <div class="wrap"><div class="kicker">How we work</div><h2 class="heading">A simple, clear process.</h2><p class="sub">No confusing jargon. Just a practical path from your first idea to a website ready to share.</p>
+      <div class="steps" style="margin-top:38px">
+        <article class="step reveal"><div class="num">STEP 01</div><h3>Understand</h3><p>We learn about your business, customers, goals and the content you already have.</p></article>
+        <article class="step reveal"><div class="num">STEP 02</div><h3>Design & build</h3><p>We agree on the pages and look, then create and test the website with your feedback.</p></article>
+        <article class="step reveal"><div class="num">STEP 03</div><h3>Launch</h3><p>After approval, connect your domain and hosting, check everything and publish.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-grid">
+      <div><div class="kicker">Start a conversation</div><h2 class="heading">Let's build your<br>next step.</h2><p class="sub">Share a little about your business and the website you're imagining. We'll use your message to start the conversation.</p><div class="contact-details" style="margin-top:28px"><strong>MONOLITH WEB</strong><br>Website design & development<br><br><span>Contact form opens your email app. Add your real business email before publishing.</span></div></div>
+      <form class="form" id="enquiry">
+        <div><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required placeholder="Name"></div>
+        <div><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></div>
+        <div class="full"><label for="business">Business name (optional)</label><input id="business" name="business" placeholder="Your business"></div>
+        <div class="full"><label for="service">What do you need?</label><select id="service" name="service" required><option value="">Select a service</option><option>Business website</option><option>Product catalogue</option><option>Landing page</option><option>Website redesign</option><option>Not sure yet</option></select></div>
+        <div class="full"><label for="message">Tell us about your project</label><textarea id="message" name="message" required placeholder="What does your business do, and what should your website help you achieve?"></textarea></div>
+        <div class="full"><button class="btn primary" type="submit">Prepare enquiry ↗</button></div>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><span><b>MONOLITH WEB</b> &nbsp; Digital presence, built with purpose.</span><span>© <span id="year"></span> MONOLITH WEB. All rights reserved.</span></div></footer>
+<script>
+const menu=document.getElementById('menu'),links=document.getElementById('links');
+menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'×':'☰';});
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰';}));
+document.getElementById('year').textContent=new Date().getFullYear();
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+document.getElementById('enquiry').addEventListener('submit',e=>{
+ e.preventDefault();
+ const data=new FormData(e.currentTarget);
+ // Replace this with the real, monitored business email before publishing.
+ const recipient='YOUR_EMAIL@example.com';
+ if(recipient==='YOUR_EMAIL@example.com'){
+   document.getElementById('formStatus').textContent='Demo mode: add your business email in the website code before accepting enquiries.';
+   return;
+ }
+ const subject=encodeURIComponent('Website enquiry — '+data.get('service'));
+ const body=encodeURIComponent('Name: '+data.get('name')+'\nEmail: '+data.get('email')+'\nBusiness: '+(data.get('business')||'Not provided')+'\nService: '+data.get('service')+'\n\nProject details:\n'+data.get('message'));
+ document.getElementById('formStatus').textContent='Opening your email app…';
+ window.location.href='mailto:'+recipient+'?subject='+subject+'&body='+body;
+});
+</script>
+</body>
+</html>
